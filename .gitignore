@@ -1,0 +1,6 @@
+# The Sheet export is a local convenience for offline builds only.
+# It holds every passage across every translation, so it stays out of a public repo.
+data/
+__pycache__/
+*.pyc
+.DS_Store

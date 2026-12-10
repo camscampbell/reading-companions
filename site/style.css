@@ -1,0 +1,325 @@
+/* Cams Campbell Reads — reading companions.
+   Typography follows the instalment PDFs: Lora throughout, generous measure,
+   small-caps labels, short rules instead of boxes. */
+
+:root {
+  --paper: #fbf9f4;
+  --ink: #1f1c18;
+  --ink-soft: #55504a;
+  --ink-faint: #8a837a;
+  --rule: #d8d2c6;
+  --accent: #7a2e1d;
+  --measure: 34rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #161513;
+    --ink: #ece7df;
+    --ink-soft: #b2aaa0;
+    --ink-faint: #837b71;
+    --rule: #332f2a;
+    --accent: #d08b73;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Lora", Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 0 1.5rem 5rem;
+}
+
+/* ---------- masthead ---------- */
+
+.masthead {
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 3rem;
+}
+
+.wordmark {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 1.6rem 1.5rem;
+  font-size: 0.74rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.wordmark a { color: var(--ink-soft); text-decoration: none; }
+.wordmark a:hover { color: var(--accent); }
+
+/* ---------- headings and lede ---------- */
+
+h1 {
+  font-size: clamp(1.9rem, 4.5vw, 2.7rem);
+  line-height: 1.15;
+  font-weight: 600;
+  margin: 0 0 1.5rem;
+  max-width: 30rem;
+}
+
+.lede {
+  max-width: var(--measure);
+  font-size: 1.08rem;
+  color: var(--ink-soft);
+}
+
+.editorial-placeholder {
+  border-left: 2px solid var(--accent);
+  padding: 0.2rem 0 0.2rem 1.1rem;
+  margin: 0 0 3rem;
+}
+
+h2.plain {
+  font-size: 0.76rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  font-weight: 600;
+  margin: 3.5rem 0 1.2rem;
+}
+
+/* ---------- translator roster ---------- */
+
+.roster {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.1rem 2rem;
+  max-width: 48rem;
+}
+
+.roster li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.roster .who { flex: 1; }
+.roster .year, .translator .year { color: var(--ink-faint); font-size: 0.85em; }
+
+/* ---------- contents ---------- */
+
+.toc {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+  columns: 2;
+  column-gap: 2rem;
+  max-width: 40rem;
+}
+
+.toc li { padding: 0.25rem 0; break-inside: avoid; }
+.toc a { color: var(--ink-soft); text-decoration-color: var(--rule); }
+.toc a:hover { color: var(--accent); }
+
+/* ---------- passages ---------- */
+
+.passage {
+  margin: 4rem 0 0;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.passage h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin: 0 0 1.2rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.passage h2 a { color: var(--ink); text-decoration: none; }
+.passage h2 a:hover { color: var(--accent); }
+.passage h2 .page { color: var(--ink-faint); font-size: 0.8rem; font-weight: 400; }
+
+.russian {
+  max-width: var(--measure);
+  margin: 0 0 2rem;
+  padding-left: 1.1rem;
+  border-left: 2px solid var(--rule);
+  color: var(--ink-soft);
+  font-size: 1.02rem;
+  font-style: italic;
+}
+
+.renderings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+  gap: 1.8rem 2.4rem;
+}
+
+.rendering p { margin: 0; }
+
+.translator {
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 0.45rem !important;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.rendering .text {
+  hyphens: auto;
+  text-wrap: pretty;
+}
+
+.commentary {
+  max-width: var(--measure);
+  margin: 2.5rem 0 0;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.commentary p { margin: 0; }
+
+/* ---------- characters ---------- */
+
+.chargroup { margin: 3.5rem 0 0; }
+
+.chargroup h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0 0 0.3rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.chargroup h3 {
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  font-weight: 600;
+  margin: 2rem 0 0.6rem;
+}
+
+.chars { margin: 0; }
+
+.chars dt {
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.chars .fullname {
+  font-weight: 400;
+  font-style: italic;
+  color: var(--ink-faint);
+  font-size: 0.92em;
+  margin-left: 0.4rem;
+}
+
+.chars dd {
+  margin: 0.15rem 0 0;
+  color: var(--ink-soft);
+  max-width: var(--measure);
+}
+
+/* ---------- index ---------- */
+
+.cards {
+  list-style: none;
+  padding: 0;
+  margin: 2.5rem 0 0;
+  display: grid;
+  gap: 1.5rem;
+  max-width: 44rem;
+}
+
+.cards li {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.cards a {
+  display: block;
+  font-size: 1.25rem;
+  color: var(--ink);
+  text-decoration: none;
+  margin-bottom: 0.3rem;
+}
+
+.cards a:hover { color: var(--accent); }
+.cards span { color: var(--ink-soft); font-size: 0.95rem; }
+
+.schedule {
+  width: 100%;
+  max-width: 44rem;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.schedule th {
+  text-align: left;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  font-weight: 600;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.schedule td {
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: baseline;
+}
+
+.schedule .when { white-space: nowrap; color: var(--ink-soft); padding-left: 1.5rem; }
+
+/* ---------- call to action, footer ---------- */
+
+.cta {
+  margin: 5rem 0 0;
+  padding: 1.8rem 0 0;
+  border-top: 2px solid var(--ink);
+  max-width: var(--measure);
+}
+
+.cta p { margin: 0 0 0.6rem; }
+.cta a { color: var(--accent); }
+
+footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 4rem;
+}
+
+footer p {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 1.6rem 1.5rem 3rem;
+  font-size: 0.82rem;
+  color: var(--ink-faint);
+  line-height: 1.5;
+}
+
+footer a, .lede a { color: inherit; }
+
+@media (max-width: 34rem) {
+  .toc { columns: 1; }
+  body { font-size: 16px; }
+}
