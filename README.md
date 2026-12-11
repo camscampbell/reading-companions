@@ -37,17 +37,17 @@ committed.
 One-time setup: in the repository's **Settings → Pages**, set the source to
 **GitHub Actions**. The Sheet must be viewable by anyone with the link, which it already is.
 
-## Two columns worth adding to the Sheet
+## The two control columns
 
-Both are optional and the build works without them, but the page is much stronger with
-the first and much safer with the second.
+Both are in the Sheet now. The build works without either, but the page is much stronger
+with the first and much safer with the second.
 
-**`Commentary`** — a sentence or two per passage on what the comparison reveals. This is
+**`Commentary`** (column L) — a sentence or two per passage on what the comparison reveals. This is
 the part that makes the page worth reading and worth linking to; a bare table of
 renderings is data, not an argument. Without this column the passages render as
 comparisons alone.
 
-**`Publish`** — `yes` on the rows that should appear publicly. With the column present,
+**`Publish`** (column M, currently `yes` on all ten rows) — `yes` on the rows that should appear publicly. With the column present,
 only those rows are built; without it, every row is published. This is how you keep the
 full working set private while a curated selection goes on the open web.
 
